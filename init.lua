@@ -1025,6 +1025,7 @@ do
   -- NOTE: You can add your own plugins, configuration, etc. in `lua/custom/plugins/*.lua`.
   --
   -- For independent modules, uncomment the convenience loader:
+  require 'custom.options'
   require 'custom.plugins'
   --
   -- `custom.plugins` automatically loads files from that directory, but their
